@@ -1,0 +1,6 @@
+room_directory
+student_tests
+*.o
+*.dSYM/
+.DS_Store
+__pycache__/
